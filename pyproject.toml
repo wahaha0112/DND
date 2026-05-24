@@ -1,0 +1,9 @@
+[project]
+name = "dnd-repro"
+version = "0.1.0"
+description = "Core reproduction of DND: Deep Learning-Based Directed Network Disintegrator"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

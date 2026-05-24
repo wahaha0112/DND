@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+DND(1).pdf
+AGENTS.md
+outputs/metrics_backup_/
